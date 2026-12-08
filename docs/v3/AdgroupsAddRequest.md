@@ -70,6 +70,7 @@ Name | Type | Description | Notes
 **SmartTargetingMode** | [***SmartTargetingMode**](SmartTargetingMode.md) |  | [optional] [default to null]
 **SmartCouponMode** | [***SmartCouponMode**](SmartCouponMode.md) |  | [optional] [default to null]
 **IsSmartDeliveryUpgradeProject** | **bool** |  | [optional] [default to null]
+**NineImagesExpansion** | [***NineImagesExpansion**](NineImagesExpansion.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

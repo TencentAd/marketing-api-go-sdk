@@ -906,6 +906,7 @@ Name | Type | Description | Notes
 **MixIncomeRoi7d** | **float64** |  | [optional] [default to null]
 **MixIncomeRoi14d** | **float64** |  | [optional] [default to null]
 **MixIncomeRoi** | **float64** |  | [optional] [default to null]
+**SliderUv** | **int64** |  | [optional] [default to null]
 **AdgroupId** | **int64** |  | [optional] [default to null]
 **AdgroupName** | **string** |  | [optional] [default to null]
 **DynamicCreativeId** | **int64** |  | [optional] [default to null]

@@ -22,4 +22,5 @@ type AuthListStruct struct {
 	AuthType           WechatAuthType     `json:"auth_type,omitempty"`
 	AuthScope          WechatAuthScope    `json:"auth_scope,omitempty"`
 	IsAdAcct           *bool              `json:"is_ad_acct,omitempty"`
+	AuthSubScope       WechatAuthSubScope `json:"auth_sub_scope,omitempty"`
 }

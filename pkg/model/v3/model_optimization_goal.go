@@ -101,6 +101,7 @@ const (
 	OptimizationGoal_REGULAR_PRICE_COURSE                   OptimizationGoal = "OPTIMIZATIONGOAL_REGULAR_PRICE_COURSE"
 	OptimizationGoal_VISIT_STROE                            OptimizationGoal = "OPTIMIZATIONGOAL_VISIT_STROE"
 	OptimizationGoal_EFFECTIVE_ENTRY                        OptimizationGoal = "OPTIMIZATIONGOAL_EFFECTIVE_ENTRY"
+	OptimizationGoal_ENTER_LIVE_ROOM                        OptimizationGoal = "OPTIMIZATIONGOAL_ENTER_LIVE_ROOM"
 	OptimizationGoal_CREDIT_RATIO                           OptimizationGoal = "OPTIMIZATIONGOAL_CREDIT_RATIO"
 	OptimizationGoal_QYT_LIVE_STREAM_DEAL                   OptimizationGoal = "OPTIMIZATIONGOAL_QYT_LIVE_STREAM_DEAL"
 	OptimizationGoal_QYT_LIVE_STREAM_PRODUCT_CLICK          OptimizationGoal = "OPTIMIZATIONGOAL_QYT_LIVE_STREAM_PRODUCT_CLICK"

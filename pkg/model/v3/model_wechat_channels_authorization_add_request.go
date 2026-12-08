@@ -17,4 +17,5 @@ type WechatChannelsAuthorizationAddRequest struct {
 	AuthorizationScope             WechatChannelsAuthScope                 `json:"authorization_scope,omitempty"`
 	AuthorizationBeginTime         *int64                                  `json:"authorization_begin_time,omitempty"`
 	AuthorizationTtl               *int64                                  `json:"authorization_ttl,omitempty"`
+	AuthorizationSubScope          WechatChannelsAuthSubScope              `json:"authorization_sub_scope,omitempty"`
 }

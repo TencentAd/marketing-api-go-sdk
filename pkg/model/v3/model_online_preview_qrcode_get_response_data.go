@@ -13,4 +13,5 @@ type OnlinePreviewQrcodeGetResponseData struct {
 	QrcodeUrl      *string      `json:"qrcode_url,omitempty"`
 	ExpirationTime *int64       `json:"expiration_time,omitempty"`
 	UserIdType     ViewerIdType `json:"user_id_type,omitempty"`
+	Tips           *string      `json:"tips,omitempty"`
 }

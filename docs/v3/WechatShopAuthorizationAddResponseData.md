@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **AuthorizationDescription** | **string** |  | [optional] [default to null]
 **AuthorizationAgreement** | **string** |  | [optional] [default to null]
 **WechatChannelsShopName** | **string** |  | [optional] [default to null]
+**WechatChannelsAgreementUrl** | **string** |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

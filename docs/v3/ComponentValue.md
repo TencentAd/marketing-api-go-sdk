@@ -37,6 +37,7 @@ Name | Type | Description | Notes
 **MiniCardLink** | [***MiniCardLinkComponent**](mini_card_link_component.md) |  | [optional] [default to null]
 **FloatingZoneList** | [***FloatingZoneListComponent**](floating_zone_list_component.md) |  | [optional] [default to null]
 **VideoChannelsContent** | [***VideoChannelsContentComponent**](video_channels_content_component.md) |  | [optional] [default to null]
+**Audio** | [***AudioComponent**](audio_component.md) |  | [optional] [default to null]
 **WechatShopActivity** | [***WechatShopActivityComponent**](wechat_shop_activity_component.md) |  | [optional] [default to null]
 **WxgameDirectPage** | [***WxgameDirectPageComponent**](wxgame_direct_page_component.md) |  | [optional] [default to null]
 **VideoList** | [***VideoListComponent**](video_list_component.md) |  | [optional] [default to null]
@@ -45,6 +46,8 @@ Name | Type | Description | Notes
 **RewardedBrowse** | [***RewardedBrowseComponent**](rewarded_browse_component.md) |  | [optional] [default to null]
 **MdpaTitle** | [***MdpaTitleComponent**](mdpa_title_component.md) |  | [optional] [default to null]
 **MdpaDescription** | [***MdpaDescriptionComponent**](mdpa_description_component.md) |  | [optional] [default to null]
+**ActivityCard** | [***ActivityCardComponent**](activity_card_component.md) |  | [optional] [default to null]
+**BrandWall** | [***BrandWallComponent**](brand_wall_component.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

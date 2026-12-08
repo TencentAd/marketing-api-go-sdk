@@ -47,6 +47,8 @@ Name | Type | Description | Notes
 **ChannelsBrand** | [**[]BrandComponent**](brand_component.md) |  | [optional] [default to null]
 **MdpaTitle** | [**[]MdpaTitleComponent**](mdpa_title_component.md) |  | [optional] [default to null]
 **MdpaDescription** | [**[]MdpaDescriptionComponent**](mdpa_description_component.md) |  | [optional] [default to null]
+**ActivityCard** | [**[]ActivityCardComponent**](activity_card_component.md) |  | [optional] [default to null]
+**BrandWall** | [**[]BrandWallComponent**](brand_wall_component.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

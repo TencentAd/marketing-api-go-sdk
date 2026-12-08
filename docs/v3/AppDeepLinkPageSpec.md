@@ -12,6 +12,7 @@ Name | Type | Description | Notes
 **MpaIosDeepLinkWildcardUrl** | **string** |  | [optional] [default to null]
 **MpaUniversalLinkWildcardUrl** | **string** |  | [optional] [default to null]
 **DeepLinkUrl** | **string** |  | [optional] [default to null]
+**SecondaryAppDeepLinkData** | [***SecondaryAppDeepLinkStruct**](secondary_app_deep_link_struct.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

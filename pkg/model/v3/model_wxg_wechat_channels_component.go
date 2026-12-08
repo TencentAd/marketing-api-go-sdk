@@ -11,8 +11,9 @@ package model
 
 // 视频号动态组件
 type WxgWechatChannelsComponent struct {
-	ComponentType WechatChannelsComponentType `json:"component_type,omitempty"`
-	Icon          *string                     `json:"icon,omitempty"`
-	Wording       *string                     `json:"wording,omitempty"`
-	ComponentUuid *string                     `json:"component_uuid,omitempty"`
+	ComponentType    WechatChannelsComponentType    `json:"component_type,omitempty"`
+	Icon             *string                        `json:"icon,omitempty"`
+	Wording          *string                        `json:"wording,omitempty"`
+	ComponentUuid    *string                        `json:"component_uuid,omitempty"`
+	ComponentSubType WechatChannelsComponentSubType `json:"component_sub_type,omitempty"`
 }

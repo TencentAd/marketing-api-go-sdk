@@ -16,4 +16,7 @@ type WecomCustomerAcquisitionLinkAddRequest struct {
 	UserIdList       *[]string `json:"user_id_list,omitempty"`
 	DepartmentIdList *[]int64  `json:"department_id_list,omitempty"`
 	SkipVerify       *bool     `json:"skip_verify,omitempty"`
+	State            *string   `json:"state,omitempty"`
+	TagList          *string   `json:"tag_list,omitempty"`
+	WelcomeMsg       *string   `json:"welcome_msg,omitempty"`
 }

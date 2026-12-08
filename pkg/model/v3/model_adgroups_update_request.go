@@ -52,4 +52,5 @@ type AdgroupsUpdateRequest struct {
 	IndustryValueExplore              *IndustryValueExplore          `json:"industry_value_explore,omitempty"`
 	SmartTargetingMode                SmartTargetingMode             `json:"smart_targeting_mode,omitempty"`
 	SmartCouponMode                   SmartCouponMode                `json:"smart_coupon_mode,omitempty"`
+	NineImagesExpansion               NineImagesExpansion            `json:"nine_images_expansion,omitempty"`
 }

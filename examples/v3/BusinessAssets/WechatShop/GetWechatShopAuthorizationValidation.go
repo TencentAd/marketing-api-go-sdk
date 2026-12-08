@@ -18,6 +18,7 @@ import (
 	"github.com/tencentad/marketing-api-go-sdk/pkg/api/v3"
 	"github.com/tencentad/marketing-api-go-sdk/pkg/config/v3"
 	"github.com/tencentad/marketing-api-go-sdk/pkg/errors"
+	"github.com/tencentad/marketing-api-go-sdk/pkg/model/v3"
 )
 
 type WechatShopAuthorizationValidationGetExample struct {
@@ -37,7 +38,7 @@ func (e *WechatShopAuthorizationValidationGetExample) Init() {
 	e.WechatShopAuthorizationValidationGetOpts = &api.WechatShopAuthorizationValidationGetOpts{}
 }
 
-func (e *WechatShopAuthorizationValidationGetExample) RunExample() (interface{}, http.Header, error) {
+func (e *WechatShopAuthorizationValidationGetExample) RunExample() (model.WechatShopAuthorizationValidationGetResponseData, http.Header, error) {
 	tads := e.TAds
 	// change ctx as needed
 	ctx := *tads.Ctx

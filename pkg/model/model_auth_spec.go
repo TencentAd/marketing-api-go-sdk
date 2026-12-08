@@ -14,4 +14,5 @@ type AuthSpec struct {
 	CertificationList *[]Certification               `json:"certification_list,omitempty"`
 	Relationship      PromotedObjectAuthRelationship `json:"relationship,omitempty"`
 	AuthScope         WechatAuthScope                `json:"auth_scope,omitempty"`
+	AuthSubScope      WechatAuthSubScope             `json:"auth_sub_scope,omitempty"`
 }

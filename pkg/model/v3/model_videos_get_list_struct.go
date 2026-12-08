@@ -45,5 +45,6 @@ type VideosGetListStruct struct {
 	Status                   MediaStatusType   `json:"status,omitempty"`
 	SimilarityStatus         SimilarityStatus  `json:"similarity_status,omitempty"`
 	AigcFlag                 AigcFlag          `json:"aigc_flag,omitempty"`
+	AiDeclaration            AiDeclaration     `json:"ai_declaration,omitempty"`
 	CoverId                  *string           `json:"cover_id,omitempty"`
 }

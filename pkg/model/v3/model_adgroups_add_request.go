@@ -77,4 +77,5 @@ type AdgroupsAddRequest struct {
 	SmartTargetingMode                SmartTargetingMode             `json:"smart_targeting_mode,omitempty"`
 	SmartCouponMode                   SmartCouponMode                `json:"smart_coupon_mode,omitempty"`
 	IsSmartDeliveryUpgradeProject     *bool                          `json:"is_smart_delivery_upgrade_project,omitempty"`
+	NineImagesExpansion               NineImagesExpansion            `json:"nine_images_expansion,omitempty"`
 }

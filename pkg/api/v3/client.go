@@ -464,7 +464,11 @@ type APIClient struct {
 
 	WechatChannelsAdAccountApi *WechatChannelsAdAccountApiService
 
+	WechatChannelsAdAccountCancelLogoutQrcodeApi *WechatChannelsAdAccountCancelLogoutQrcodeApiService
+
 	WechatChannelsAdAccountCertificationFileApi *WechatChannelsAdAccountCertificationFileApiService
+
+	WechatChannelsAdAccountLogoutQrcodeApi *WechatChannelsAdAccountLogoutQrcodeApiService
 
 	WechatChannelsAdAccountValidationApi *WechatChannelsAdAccountValidationApiService
 
@@ -505,6 +509,8 @@ type APIClient struct {
 	WecomCustomerAcquisitionLinkApi *WecomCustomerAcquisitionLinkApiService
 
 	WecomDepartmentUserApi *WecomDepartmentUserApiService
+
+	WecomUseridToOpenuseridApi *WecomUseridToOpenuseridApiService
 
 	WildcardsApi *WildcardsApiService
 
@@ -751,7 +757,9 @@ func NewAPIClient(sdkConfig *config.SDKConfig) *APIClient {
 	c.WalletTransferApi = (*WalletTransferApiService)(&c.common)
 	c.WechatChannelsAccountsApi = (*WechatChannelsAccountsApiService)(&c.common)
 	c.WechatChannelsAdAccountApi = (*WechatChannelsAdAccountApiService)(&c.common)
+	c.WechatChannelsAdAccountCancelLogoutQrcodeApi = (*WechatChannelsAdAccountCancelLogoutQrcodeApiService)(&c.common)
 	c.WechatChannelsAdAccountCertificationFileApi = (*WechatChannelsAdAccountCertificationFileApiService)(&c.common)
+	c.WechatChannelsAdAccountLogoutQrcodeApi = (*WechatChannelsAdAccountLogoutQrcodeApiService)(&c.common)
 	c.WechatChannelsAdAccountValidationApi = (*WechatChannelsAdAccountValidationApiService)(&c.common)
 	c.WechatChannelsAdAccountWechatBindingApi = (*WechatChannelsAdAccountWechatBindingApiService)(&c.common)
 	c.WechatChannelsAuthorizationApi = (*WechatChannelsAuthorizationApiService)(&c.common)
@@ -772,6 +780,7 @@ func NewAPIClient(sdkConfig *config.SDKConfig) *APIClient {
 	c.WechatStoreProductItemsApi = (*WechatStoreProductItemsApiService)(&c.common)
 	c.WecomCustomerAcquisitionLinkApi = (*WecomCustomerAcquisitionLinkApiService)(&c.common)
 	c.WecomDepartmentUserApi = (*WecomDepartmentUserApiService)(&c.common)
+	c.WecomUseridToOpenuseridApi = (*WecomUseridToOpenuseridApiService)(&c.common)
 	c.WildcardsApi = (*WildcardsApiService)(&c.common)
 	c.WxGamePlayablePageApi = (*WxGamePlayablePageApiService)(&c.common)
 	c.XijingComplexTemplateApi = (*XijingComplexTemplateApiService)(&c.common)

@@ -54,4 +54,5 @@ const (
 	CalcStatus_SETTLED_ACCOUNT         CalcStatus = "STATUS_SETTLED_ACCOUNT"
 	CalcStatus_PRE_LOCK                CalcStatus = "STATUS_PRE_LOCK"
 	CalcStatus_CANCEL                  CalcStatus = "STATUS_CANCEL"
+	CalcStatus_PART_APPROVED           CalcStatus = "STATUS_PART_APPROVED"
 )

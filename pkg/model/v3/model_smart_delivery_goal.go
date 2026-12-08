@@ -44,6 +44,7 @@ const (
 	SmartDeliveryGoal_WECHAT_STORE_FIRST_TWENTY_FOUR_HOUR_ECOMMERCE_ORDER                  SmartDeliveryGoal = "SMART_DELIVERY_GOAL_WECHAT_STORE_FIRST_TWENTY_FOUR_HOUR_ECOMMERCE_ORDER"
 	SmartDeliveryGoal_WECHAT_STORE_NET_PROFIT_ROAS                                         SmartDeliveryGoal = "SMART_DELIVERY_GOAL_WECHAT_STORE_NET_PROFIT_ROAS"
 	SmartDeliveryGoal_WECHAT_STORE_NET_PROFIT                                              SmartDeliveryGoal = "SMART_DELIVERY_GOAL_WECHAT_STORE_NET_PROFIT"
+	SmartDeliveryGoal_WECHAT_STORE_FIRST_TWENTY_FOUR_HOUR_ORDER_ROAS                       SmartDeliveryGoal = "SMART_DELIVERY_GOAL_WECHAT_STORE_FIRST_TWENTY_FOUR_HOUR_ORDER_ROAS"
 	SmartDeliveryGoal_LEADS_BUSINESS_SERVICES                                              SmartDeliveryGoal = "SMART_DELIVERY_GOAL_LEADS_BUSINESS_SERVICES"
 	SmartDeliveryGoal_LEADS_TRAVEL                                                         SmartDeliveryGoal = "SMART_DELIVERY_GOAL_LEADS_TRAVEL"
 	SmartDeliveryGoal_LEADS_INTEGRATED_SERVICES                                            SmartDeliveryGoal = "SMART_DELIVERY_GOAL_LEADS_INTEGRATED_SERVICES"

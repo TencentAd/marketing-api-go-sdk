@@ -914,6 +914,7 @@ type ReportStruct struct {
 	MixIncomeRoi7d                             *float64 `json:"mix_income_roi_7d,omitempty"`
 	MixIncomeRoi14d                            *float64 `json:"mix_income_roi_14d,omitempty"`
 	MixIncomeRoi                               *float64 `json:"mix_income_roi,omitempty"`
+	SliderUv                                   *int64   `json:"slider_uv,omitempty"`
 	AdgroupId                                  *int64   `json:"adgroup_id,omitempty"`
 	AdgroupName                                *string  `json:"adgroup_name,omitempty"`
 	DynamicCreativeId                          *int64   `json:"dynamic_creative_id,omitempty"`

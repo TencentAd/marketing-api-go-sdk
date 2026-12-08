@@ -24,6 +24,7 @@ Name | Type | Description | Notes
 **SampleAspectRatio** | **string** |  | [optional] [default to null]
 **SimilarityStatus** | [***SimilarityStatus**](SimilarityStatus.md) |  | [optional] [default to null]
 **AigcFlag** | [***AigcFlag**](AigcFlag.md) |  | [optional] [default to null]
+**AiDeclaration** | [***AiDeclaration**](AiDeclaration.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

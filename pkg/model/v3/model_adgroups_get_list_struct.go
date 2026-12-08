@@ -91,4 +91,5 @@ type AdgroupsGetListStruct struct {
 	EnableSteadyExploration           *bool                          `json:"enable_steady_exploration,omitempty"`
 	AdxRealtimeType                   AdxRealtimeType                `json:"adx_realtime_type,omitempty"`
 	SmartTargetingStatus              SmartTargetingStatus           `json:"smart_targeting_status,omitempty"`
+	NineImagesExpansion               NineImagesExpansion            `json:"nine_images_expansion,omitempty"`
 }

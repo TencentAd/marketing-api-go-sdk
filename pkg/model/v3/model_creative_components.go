@@ -55,4 +55,6 @@ type CreativeComponents struct {
 	ChannelsBrand        *[]BrandComponent                `json:"channels_brand,omitempty"`
 	MdpaTitle            *[]MdpaTitleComponent            `json:"mdpa_title,omitempty"`
 	MdpaDescription      *[]MdpaDescriptionComponent      `json:"mdpa_description,omitempty"`
+	ActivityCard         *[]ActivityCardComponent         `json:"activity_card,omitempty"`
+	BrandWall            *[]BrandWallComponent            `json:"brand_wall,omitempty"`
 }

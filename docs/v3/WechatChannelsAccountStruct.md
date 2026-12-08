@@ -20,6 +20,7 @@ Name | Type | Description | Notes
 **IsDisable** | **bool** |  | [optional] [default to null]
 **DisableMessage** | **string** |  | [optional] [default to null]
 **AuthorizationStatus** | [***WechatChannelsAuthStatus**](WechatChannelsAuthStatus.md) |  | [optional] [default to null]
+**AuthorizationSubScope** | [***WechatChannelsAuthSubScope**](WechatChannelsAuthSubScope.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

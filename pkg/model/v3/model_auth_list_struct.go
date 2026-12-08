@@ -11,23 +11,24 @@ package model
 
 // 返回结构
 type AuthListStruct struct {
-	WechatChannelsAccountName *string                  `json:"wechat_channels_account_name,omitempty"`
-	FinderUsername            *string                  `json:"finder_username,omitempty"`
-	AuthorizationId           *string                  `json:"authorization_id,omitempty"`
-	AuthorizationBeginTime    *int64                   `json:"authorization_begin_time,omitempty"`
-	AuthorizationTtl          *int64                   `json:"authorization_ttl,omitempty"`
-	AuthorizationStatus       WechatChannelsAuthStatus `json:"authorization_status,omitempty"`
-	AuditMsg                  *string                  `json:"audit_msg,omitempty"`
-	AuthorizationType         WechatChannelsAuthType   `json:"authorization_type,omitempty"`
-	AuthorizationScope        WechatChannelsAuthScope  `json:"authorization_scope,omitempty"`
-	IsAdAcct                  *bool                    `json:"is_ad_acct,omitempty"`
-	WechatChannelsAccountIcon *string                  `json:"wechat_channels_account_icon,omitempty"`
-	WechatChannelsAccountId   *string                  `json:"wechat_channels_account_id,omitempty"`
-	IsBlocked                 *bool                    `json:"is_blocked,omitempty"`
-	IsPrivate                 *bool                    `json:"is_private,omitempty"`
-	LogoutTimeSecond          *int64                   `json:"logout_time_second,omitempty"`
-	CreatedSourceList         *[]string                `json:"created_source_list,omitempty"`
-	AuthorizationQrCodeUrl    *string                  `json:"authorization_qr_code_url,omitempty"`
-	AuthorizationExpiredTime  *int64                   `json:"authorization_expired_time,omitempty"`
-	AuthorizationAgreement    *string                  `json:"authorization_agreement,omitempty"`
+	WechatChannelsAccountName *string                    `json:"wechat_channels_account_name,omitempty"`
+	FinderUsername            *string                    `json:"finder_username,omitempty"`
+	AuthorizationId           *string                    `json:"authorization_id,omitempty"`
+	AuthorizationBeginTime    *int64                     `json:"authorization_begin_time,omitempty"`
+	AuthorizationTtl          *int64                     `json:"authorization_ttl,omitempty"`
+	AuthorizationStatus       WechatChannelsAuthStatus   `json:"authorization_status,omitempty"`
+	AuditMsg                  *string                    `json:"audit_msg,omitempty"`
+	AuthorizationType         WechatChannelsAuthType     `json:"authorization_type,omitempty"`
+	AuthorizationScope        WechatChannelsAuthScope    `json:"authorization_scope,omitempty"`
+	IsAdAcct                  *bool                      `json:"is_ad_acct,omitempty"`
+	WechatChannelsAccountIcon *string                    `json:"wechat_channels_account_icon,omitempty"`
+	WechatChannelsAccountId   *string                    `json:"wechat_channels_account_id,omitempty"`
+	IsBlocked                 *bool                      `json:"is_blocked,omitempty"`
+	IsPrivate                 *bool                      `json:"is_private,omitempty"`
+	LogoutTimeSecond          *int64                     `json:"logout_time_second,omitempty"`
+	CreatedSourceList         *[]string                  `json:"created_source_list,omitempty"`
+	AuthorizationQrCodeUrl    *string                    `json:"authorization_qr_code_url,omitempty"`
+	AuthorizationExpiredTime  *int64                     `json:"authorization_expired_time,omitempty"`
+	AuthorizationAgreement    *string                    `json:"authorization_agreement,omitempty"`
+	AuthorizationSubScope     WechatChannelsAuthSubScope `json:"authorization_sub_scope,omitempty"`
 }

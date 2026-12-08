@@ -51,6 +51,7 @@ Name | Type | Description | Notes
 **WechatStoreNetProfitRoiSpec** | [***SmartDeliveryGoalWechatStoreNetProfitRoiSpec**](smart_delivery_goal_wechat_store_net_profit_roi_spec.md) |  | [optional] [default to null]
 **WechatStoreNetProfitSpec** | [***SmartDeliveryGoalWechatStoreNetProfitSpec**](smart_delivery_goal_wechat_store_net_profit_spec.md) |  | [optional] [default to null]
 **QytCollectSpec** | [***SmartDeliveryGoalQytSpec**](smart_delivery_goal_qyt_spec.md) |  | [optional] [default to null]
+**WechatStoreFirstTwentyFourHourOrderRoiSpec** | [***SmartDeliveryGoalWechatStoreFirstTwentyFourHourOrderRoiSpec**](smart_delivery_goal_wechat_store_first_twenty_four_hour_order_roi_spec.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

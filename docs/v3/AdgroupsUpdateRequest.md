@@ -45,6 +45,7 @@ Name | Type | Description | Notes
 **IndustryValueExplore** | [***IndustryValueExplore**](industry_value_explore.md) |  | [optional] [default to null]
 **SmartTargetingMode** | [***SmartTargetingMode**](SmartTargetingMode.md) |  | [optional] [default to null]
 **SmartCouponMode** | [***SmartCouponMode**](SmartCouponMode.md) |  | [optional] [default to null]
+**NineImagesExpansion** | [***NineImagesExpansion**](NineImagesExpansion.md) |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

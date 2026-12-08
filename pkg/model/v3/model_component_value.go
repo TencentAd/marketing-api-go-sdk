@@ -45,6 +45,7 @@ type ComponentValue struct {
 	MiniCardLink         *MiniCardLinkComponent         `json:"mini_card_link,omitempty"`
 	FloatingZoneList     *FloatingZoneListComponent     `json:"floating_zone_list,omitempty"`
 	VideoChannelsContent *VideoChannelsContentComponent `json:"video_channels_content,omitempty"`
+	Audio                *AudioComponent                `json:"audio,omitempty"`
 	WechatShopActivity   *WechatShopActivityComponent   `json:"wechat_shop_activity,omitempty"`
 	WxgameDirectPage     *WxgameDirectPageComponent     `json:"wxgame_direct_page,omitempty"`
 	VideoList            *VideoListComponent            `json:"video_list,omitempty"`
@@ -53,4 +54,6 @@ type ComponentValue struct {
 	RewardedBrowse       *RewardedBrowseComponent       `json:"rewarded_browse,omitempty"`
 	MdpaTitle            *MdpaTitleComponent            `json:"mdpa_title,omitempty"`
 	MdpaDescription      *MdpaDescriptionComponent      `json:"mdpa_description,omitempty"`
+	ActivityCard         *ActivityCardComponent         `json:"activity_card,omitempty"`
+	BrandWall            *BrandWallComponent            `json:"brand_wall,omitempty"`
 }

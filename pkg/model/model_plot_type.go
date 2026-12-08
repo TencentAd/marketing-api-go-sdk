@@ -14,9 +14,10 @@ type PlotType string
 
 // List of PlotType
 const (
-	PlotType_RED_ENVELOPE PlotType = "RED_ENVELOPE"
-	PlotType_HIGH_LIGHT   PlotType = "HIGH_LIGHT"
-	PlotType_HEART_BEAT   PlotType = "HEART_BEAT"
-	PlotType_MULTI_PACKET PlotType = "MULTI_PACKET"
-	PlotType_GIFT_STORY   PlotType = "GIFT_STORY"
+	PlotType_RED_ENVELOPE    PlotType = "RED_ENVELOPE"
+	PlotType_HIGH_LIGHT      PlotType = "HIGH_LIGHT"
+	PlotType_HEART_BEAT      PlotType = "HEART_BEAT"
+	PlotType_MULTI_PACKET    PlotType = "MULTI_PACKET"
+	PlotType_GIFT_STORY      PlotType = "GIFT_STORY"
+	PlotType_CNY_GREETING_AD PlotType = "CNY_GREETING_AD"
 )

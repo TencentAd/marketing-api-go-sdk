@@ -14,7 +14,8 @@ type CreatedSourceType string
 
 // List of CreatedSourceType
 const (
-	CreatedSourceType_UNKNOWN      CreatedSourceType = "CREATE_SOURCE_TYPE_UNKNOWN"
-	CreatedSourceType_REWARD_QUEST CreatedSourceType = "CREATE_SOURCE_TYPE_REWARD_QUEST"
-	CreatedSourceType_FREETRADE    CreatedSourceType = "CREATE_SOURCE_TYPE_FREETRADE"
+	CreatedSourceType_UNKNOWN                  CreatedSourceType = "CREATE_SOURCE_TYPE_UNKNOWN"
+	CreatedSourceType_REWARD_QUEST             CreatedSourceType = "CREATE_SOURCE_TYPE_REWARD_QUEST"
+	CreatedSourceType_FREETRADE                CreatedSourceType = "CREATE_SOURCE_TYPE_FREETRADE"
+	CreatedSourceType_CHANNELS_QUICK_PROMOTION CreatedSourceType = "CREATE_SOURCE_TYPE_CHANNELS_QUICK_PROMOTION"
 )

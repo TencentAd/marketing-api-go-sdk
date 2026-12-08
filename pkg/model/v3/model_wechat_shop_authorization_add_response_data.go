@@ -16,4 +16,5 @@ type WechatShopAuthorizationAddResponseData struct {
 	AuthorizationDescription       *string `json:"authorization_description,omitempty"`
 	AuthorizationAgreement         *string `json:"authorization_agreement,omitempty"`
 	WechatChannelsShopName         *string `json:"wechat_channels_shop_name,omitempty"`
+	WechatChannelsAgreementUrl     *string `json:"wechat_channels_agreement_url,omitempty"`
 }

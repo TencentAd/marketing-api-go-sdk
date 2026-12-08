@@ -42,6 +42,7 @@ ChannelsUserpageobjectsApiService 获取视频号动态列表
      * @param "AdContext" (optional.Interface of AdContext) -
      * @param "ComponentTypeList" (optional.Interface of []string) -
      * @param "ComponentUuid" (optional.String) -
+     * @param "Filtering" (optional.Interface of []FilteringStruct) -
      * @param "Fields" (optional.Interface of []string) -  返回参数的字段列表
 
 @return ChannelsUserpageobjectsGetResponse
@@ -56,6 +57,7 @@ type ChannelsUserpageobjectsGetOpts struct {
 	AdContext               optional.Interface
 	ComponentTypeList       optional.Interface
 	ComponentUuid           optional.String
+	Filtering               optional.Interface
 	Fields                  optional.Interface
 }
 
@@ -101,6 +103,9 @@ func (a *ChannelsUserpageobjectsApiService) Get(ctx context.Context, accountId i
 	}
 	if localVarOptionals != nil && localVarOptionals.ComponentUuid.IsSet() {
 		localVarQueryParams.Add("component_uuid", parameterToString(localVarOptionals.ComponentUuid.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.Filtering.IsSet() {
+		localVarQueryParams.Add("filtering", parameterToString(localVarOptionals.Filtering.Value(), "multi"))
 	}
 	if localVarOptionals != nil && localVarOptionals.Fields.IsSet() {
 		localVarQueryParams.Add("fields", parameterToString(localVarOptionals.Fields.Value(), "multi"))

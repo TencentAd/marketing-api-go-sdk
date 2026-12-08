@@ -845,8 +845,16 @@ func (c *SDKClient) WechatChannelsAdAccount() *api.WechatChannelsAdAccountApiSer
 	return c.Client.WechatChannelsAdAccountApi
 }
 
+func (c *SDKClient) WechatChannelsAdAccountCancelLogoutQrcode() *api.WechatChannelsAdAccountCancelLogoutQrcodeApiService {
+	return c.Client.WechatChannelsAdAccountCancelLogoutQrcodeApi
+}
+
 func (c *SDKClient) WechatChannelsAdAccountCertificationFile() *api.WechatChannelsAdAccountCertificationFileApiService {
 	return c.Client.WechatChannelsAdAccountCertificationFileApi
+}
+
+func (c *SDKClient) WechatChannelsAdAccountLogoutQrcode() *api.WechatChannelsAdAccountLogoutQrcodeApiService {
+	return c.Client.WechatChannelsAdAccountLogoutQrcodeApi
 }
 
 func (c *SDKClient) WechatChannelsAdAccountValidation() *api.WechatChannelsAdAccountValidationApiService {
@@ -927,6 +935,10 @@ func (c *SDKClient) WecomCustomerAcquisitionLink() *api.WecomCustomerAcquisition
 
 func (c *SDKClient) WecomDepartmentUser() *api.WecomDepartmentUserApiService {
 	return c.Client.WecomDepartmentUserApi
+}
+
+func (c *SDKClient) WecomUseridToOpenuserid() *api.WecomUseridToOpenuseridApiService {
+	return c.Client.WecomUseridToOpenuseridApi
 }
 
 func (c *SDKClient) Wildcards() *api.WildcardsApiService {

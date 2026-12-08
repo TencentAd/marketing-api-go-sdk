@@ -14,8 +14,9 @@ import (
 )
 
 type WechatShopAuthorizationValidationGetResponse struct {
-	Code      *int64                  `json:"code,omitempty"`
-	Message   *string                 `json:"message,omitempty"`
-	MessageCn *string                 `json:"message_cn,omitempty"`
-	Errors    *[]model.ApiErrorStruct `json:"errors,omitempty"`
+	Code      *int64                                            `json:"code,omitempty"`
+	Message   *string                                           `json:"message,omitempty"`
+	MessageCn *string                                           `json:"message_cn,omitempty"`
+	Errors    *[]model.ApiErrorStruct                           `json:"errors,omitempty"`
+	Data      *WechatShopAuthorizationValidationGetResponseData `json:"data,omitempty"`
 }

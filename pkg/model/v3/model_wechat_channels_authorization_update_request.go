@@ -17,4 +17,5 @@ type WechatChannelsAuthorizationUpdateRequest struct {
 	AuthorizationRelationship      WechatChannelsCertificationRelationship `json:"authorization_relationship,omitempty"`
 	AuthorizationScope             WechatChannelsAuthScope                 `json:"authorization_scope,omitempty"`
 	AuthorizationCertificationList *[]Certification                        `json:"authorization_certification_list,omitempty"`
+	AuthorizationSubScope          WechatChannelsAuthSubScope              `json:"authorization_sub_scope,omitempty"`
 }

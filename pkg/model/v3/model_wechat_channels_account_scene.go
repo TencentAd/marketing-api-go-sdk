@@ -18,4 +18,5 @@ const (
 	WechatChannelsAccountScene_LIVE_AD                       WechatChannelsAccountScene = "WECHAT_CHANNELS_ACCOUNT_SECNE_LIVE_AD"
 	WechatChannelsAccountScene_FEEDS_CREATIVE                WechatChannelsAccountScene = "WECHAT_CHANNELS_ACCOUNT_SECNE_FEEDS_CREATIVE"
 	WechatChannelsAccountScene_VIDEO_NATIVE_CONTENT_CREATIVE WechatChannelsAccountScene = "WECHAT_CHANNELS_ACCOUNT_SECNE_VIDEO_NATIVE_CONTENT_CREATIVE"
+	WechatChannelsAccountScene_PROGRAM_CREATIVE              WechatChannelsAccountScene = "WECHAT_CHANNELS_ACCOUNT_SECNE_PROGRAM_CREATIVE"
 )

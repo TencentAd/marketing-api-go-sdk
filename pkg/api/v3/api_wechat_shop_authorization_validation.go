@@ -45,14 +45,14 @@ type WechatShopAuthorizationValidationGetOpts struct {
 	Fields               optional.Interface
 }
 
-func (a *WechatShopAuthorizationValidationApiService) Get(ctx context.Context, accountId int64, localVarOptionals *WechatShopAuthorizationValidationGetOpts) (interface{}, http.Header, error) {
+func (a *WechatShopAuthorizationValidationApiService) Get(ctx context.Context, accountId int64, localVarOptionals *WechatShopAuthorizationValidationGetOpts) (WechatShopAuthorizationValidationGetResponseData, http.Header, error) {
 	var (
 		localVarHttpMethod  = strings.ToUpper("Get")
 		localVarPostBody    interface{}
 		localVarFileName    string
 		localVarFileBytes   []byte
 		localVarFileKey     string
-		localVarReturnValue interface{}
+		localVarReturnValue WechatShopAuthorizationValidationGetResponseData
 		localVarResponse    WechatShopAuthorizationValidationGetResponse
 	)
 
@@ -115,7 +115,11 @@ func (a *WechatShopAuthorizationValidationApiService) Get(ctx context.Context, a
 				err = errors.NewError(localVarResponse.Code, localVarResponse.Message, localVarResponse.MessageCn, localVarResponseErrors)
 				return localVarReturnValue, localVarHttpResponse.Header, err
 			}
-			return localVarReturnValue, localVarHttpResponse.Header, err
+			if localVarResponse.Data == nil {
+				return localVarReturnValue, localVarHttpResponse.Header, err
+			} else {
+				return *localVarResponse.Data, localVarHttpResponse.Header, err
+			}
 		} else {
 			return localVarReturnValue, localVarHttpResponse.Header, err
 		}

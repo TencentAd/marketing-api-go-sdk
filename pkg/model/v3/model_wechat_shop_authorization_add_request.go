@@ -10,7 +10,8 @@
 package model
 
 type WechatShopAuthorizationAddRequest struct {
-	AccountId              *int64  `json:"account_id,omitempty"`
-	WechatChannelsShopName *string `json:"wechat_channels_shop_name,omitempty"`
-	AuthorizationTtl       *int64  `json:"authorization_ttl,omitempty"`
+	AccountId                *int64  `json:"account_id,omitempty"`
+	WechatChannelsShopName   *string `json:"wechat_channels_shop_name,omitempty"`
+	AuthorizationTtl         *int64  `json:"authorization_ttl,omitempty"`
+	AutoAuthSameCorpChannels *bool   `json:"auto_auth_same_corp_channels,omitempty"`
 }

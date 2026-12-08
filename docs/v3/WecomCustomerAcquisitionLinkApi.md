@@ -5,6 +5,7 @@ All URIs are relative to *https://sandbox-api.e.qq.com/v3.0*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**WecomCustomerAcquisitionLinkAdd**](WecomCustomerAcquisitionLinkApi.md#WecomCustomerAcquisitionLinkAdd) | **Post** /wecom_customer_acquisition_link/add | 创建获客链接
+[**WecomCustomerAcquisitionLinkDelete**](WecomCustomerAcquisitionLinkApi.md#WecomCustomerAcquisitionLinkDelete) | **Post** /wecom_customer_acquisition_link/delete | 删除获客链接
 [**WecomCustomerAcquisitionLinkGet**](WecomCustomerAcquisitionLinkApi.md#WecomCustomerAcquisitionLinkGet) | **Get** /wecom_customer_acquisition_link/get | 查询获客链接列表
 [**WecomCustomerAcquisitionLinkUpdate**](WecomCustomerAcquisitionLinkApi.md#WecomCustomerAcquisitionLinkUpdate) | **Post** /wecom_customer_acquisition_link/update | 更新获客链接
 
@@ -23,6 +24,32 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**WecomCustomerAcquisitionLinkAddResponse**](WecomCustomerAcquisitionLinkAddResponse.md)
+
+### Authorization
+
+[accessToken](../README.md#accessToken), [nonce](../README.md#nonce), [timestamp](../README.md#timestamp)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json, application/xml
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **WecomCustomerAcquisitionLinkDelete**
+> WecomCustomerAcquisitionLinkDeleteResponse WecomCustomerAcquisitionLinkDelete(ctx, data)
+删除获客链接
+
+### Required Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+  **data** | [**WecomCustomerAcquisitionLinkDeleteRequest**](WecomCustomerAcquisitionLinkDeleteRequest.md)|  | 
+
+### Return type
+
+[**WecomCustomerAcquisitionLinkDeleteResponse**](WecomCustomerAcquisitionLinkDeleteResponse.md)
 
 ### Authorization
 
