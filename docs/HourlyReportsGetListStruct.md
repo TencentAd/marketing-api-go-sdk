@@ -261,6 +261,7 @@ Name | Type | Description | Notes
 **ValuableClickRate** | **float64** |  | [optional] [default to null]
 **ValuableClickCost** | **int64** |  | [optional] [default to null]
 **VideoPlayCount** | **int64** |  | [optional] [default to null]
+**AvgUserPlayCount** | **float64** |  | [optional] [default to null]
 **ClickImageCount** | **int64** |  | [optional] [default to null]
 **ClickDetailCount** | **int64** |  | [optional] [default to null]
 **ClickHeadCount** | **int64** |  | [optional] [default to null]

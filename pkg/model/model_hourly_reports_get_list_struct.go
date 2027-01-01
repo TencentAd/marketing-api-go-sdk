@@ -269,6 +269,7 @@ type HourlyReportsGetListStruct struct {
 	ValuableClickRate                          *float64 `json:"valuable_click_rate,omitempty"`
 	ValuableClickCost                          *int64   `json:"valuable_click_cost,omitempty"`
 	VideoPlayCount                             *int64   `json:"video_play_count,omitempty"`
+	AvgUserPlayCount                           *float64 `json:"avg_user_play_count,omitempty"`
 	ClickImageCount                            *int64   `json:"click_image_count,omitempty"`
 	ClickDetailCount                           *int64   `json:"click_detail_count,omitempty"`
 	ClickHeadCount                             *int64   `json:"click_head_count,omitempty"`
